@@ -1,5 +1,7 @@
 A simple Afterburner-less Radeon Overclock utility
 
+My apologies for the Christmas tree amount of words, I don't know why I decided to type all of that but why not.
+
 How the concept started: So, I got bored and made a python based app that overclocks Radeon graphics cards, (I'm drifting off topic but I have only tested this tool on a singular Oland based Radeon and the tool worked with no issues. It may or may not work on non Oland cards, e.g. Polaris.) Also, this tool includes manual fan control, power readings, locking clock speeds on the memory and the core. This tool does not support overclocking the memory. The tool also does not support undervolting or fan curves but I do have plans on adding those in future releases
 
 **NOTE: Any damage caused to your Radeon from using this tool I will not be responsible for, I Also won't be responsible for any fires and thermonuclear war caused by it, you have been warned.
