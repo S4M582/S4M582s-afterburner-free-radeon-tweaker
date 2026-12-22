@@ -1,4 +1,5 @@
 V1.3 Is already in the works, a bit too early? Well at this point you may as well consider it a control panel!
+EDIT: Hopefully, the UI bug is fixed!
 
 A simple Afterburner-less Radeon Overclock utility
 
