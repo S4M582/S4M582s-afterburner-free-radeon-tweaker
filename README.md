@@ -1,4 +1,4 @@
-Update 1.1 is being released soon, very early I know. but it's worth it, (spoiler, the ui is easier to read)
+V1.3 Is already in the works, a bit too early? Well at this point you may as well consider it a control panel!
 
 A simple Afterburner-less Radeon Overclock utility
 
