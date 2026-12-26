@@ -1,5 +1,4 @@
-V1.3 Is already in the works, a bit too early? Well at this point you may as well consider it a control panel!
-EDIT: Hopefully, the UI bug is fixed!
+26/12/2026: Merry late christmas yall! i have no future updates planned for the tool at the moment due to hardware limitations on my side of things, hopefully soon(er) or later i should have an rx550 to make the tool work with, so polaris might receive support for this tool! though im not sure yet.
 
 A simple Afterburner-less Radeon Overclock utility
 
